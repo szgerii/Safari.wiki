@@ -1,19 +1,19 @@
 # Követelményelemzés és Tervezés
 
-[Megvalósíthatósági terv](Megvalosíthatosagi-terv)
+[Megvalósíthatósági terv](Megvalósíthatósági-terv)
 
-[Funkcionális specifikáció](funkc-spec)
+[Funkcionális specifikáció](Funkcionális-specifikáció)
 
-[Nem funkcionális specifikáció](Nem-funkcionalis-specifikacio)
+[Nem funkcionális specifikáció](Nem-funkcionális-specifikáció)
 
-[Használati eset diagramok](use-case-diagrams)
+[Használati eset diagramok](Használati-eset-diagramok)
 
-[Felhasználói történetek](User-stories)
+[Felhasználói történetek](Felhasználói-történetek)
 
-[Osztálydiagramok](class-diagrams)
+[Osztálydiagramok](Osztálydiagramok)
 
-[Komponens diagram](comp-diag)
+[Komponens diagram](Komponens-diagram)
 
-[Drótváztervek](Wireframe)
+[Drótváztervek](Drótváztervek)
 
-[Ütemterv](utemterv)
+[Ütemterv](Ütemterv)

@@ -1,6 +1,3 @@
----
-title: Osztálydiagramok
----
 # Osztálydiagramok
 
 ## Játékmodel, pályakezelés és perzisztencia

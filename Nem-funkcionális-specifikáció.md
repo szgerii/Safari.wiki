@@ -1,6 +1,3 @@
----
-title: Nem funkcionális specifikáció
----
 # Termék követelmények
 
 ## Hatékonyság

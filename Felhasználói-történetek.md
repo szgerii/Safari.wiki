@@ -1,6 +1,3 @@
----
-title: Felhasználói történetek
----
 # Menükezelés
 
 <table>

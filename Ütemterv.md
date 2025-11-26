@@ -1,6 +1,3 @@
----
-title: Ütemterv
----
 # 1. mérföldkő: Követelményelemzés és Tervezés
 
 * **Issue Board, Milestone, Wiki felállítása GitLab-en**
