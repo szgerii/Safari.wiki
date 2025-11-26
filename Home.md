@@ -10,7 +10,7 @@
 
 [Felhasználói történetek](Felhasználói-történetek)
 
-[Osztálydiagramok](Osztálydiagramok)
+[Osztálydiagramok (PlantUML)](Osztálydiagramok-\(PlantUML\))
 
 [Komponens diagram](Komponens-diagram)
 
