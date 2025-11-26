@@ -1,3 +1,3 @@
 Készítette: Szűcs Gergely
 
-![image (1).svg](uploads/33ad1f18ef03b57d1f9c50030fe43dec/image__1_.svg)
+![image (1).png](uploads/33ad1f18ef03b57d1f9c50030fe43dec/image__1_.png)
