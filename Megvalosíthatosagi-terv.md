@@ -1,6 +1,3 @@
----
-title: Megvalósíthatósági terv
----
 # Megvalósíthatósági elemzés  
 ## Humán erőforrások  
 - 3 tervezési és tesztelési feladatokat is ellátó fejlesztő (kb 120 munkaóra/fejlesztő)
