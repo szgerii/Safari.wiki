@@ -1,3 +1,5 @@
+Készítette: Szűcs Gergely
+
 # Választott részfeladatok
 
 * 2.5D grafika (0.5 komplexitás)

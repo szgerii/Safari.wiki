@@ -1,4 +1,5 @@
-# Megvalósíthatósági elemzés  
+Készítette: Zelenák András
+
 ## Humán erőforrások  
 - 3 tervezési és tesztelési feladatokat is ellátó fejlesztő (kb 120 munkaóra/fejlesztő)
 ## Hardver erőforrások

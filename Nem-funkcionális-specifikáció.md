@@ -1,3 +1,5 @@
+Készítette: Kiss Gergő
+
 # Termék követelmények
 
 ## Hatékonyság

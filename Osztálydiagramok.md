@@ -1,4 +1,4 @@
-# Osztálydiagramok
+Készítette: Közös
 
 ## Játékmodel, pályakezelés és perzisztencia
 

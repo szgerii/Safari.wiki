@@ -1,3 +1,5 @@
+Készítette: Zelenák András
+
 ![usecase_menu.drawio.png](uploads/298e7b7059ffb57ffddddd54ffc1ebab/usecase_menu.drawio.png)
 
 ![usecase_game.drawio.png](uploads/2076401a40d238e78fd7bca448c6078e/usecase_game.drawio.png)

@@ -1,3 +1,5 @@
+Készítette: Szűcs Gergely
+
 # 1. mérföldkő: Követelményelemzés és Tervezés
 
 * **Issue Board, Milestone, Wiki felállítása GitLab-en**
