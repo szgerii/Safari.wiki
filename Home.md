@@ -12,6 +12,8 @@
 
 [Osztálydiagramok (PlantUML)](Osztálydiagramok-\(PlantUML\))
 
+[Osztálydiagramok (Képek)](Osztálydiagramok-\(GitLab-render\))
+
 [Komponens diagram](Komponens-diagram)
 
 [Drótváztervek](Drótváztervek)
