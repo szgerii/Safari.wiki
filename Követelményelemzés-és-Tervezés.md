@@ -1,9 +1,3 @@
----
-title: Követelményelemzés és Tervezés
----
-
-
-
 [Megvalósíthatósági terv](Megvalosíthatosagi-terv)
 
 [Funkcionális specifikáció](funkc-spec)
